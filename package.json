@@ -1,0 +1,1 @@
+{"description":"Detetive da Mansão — jogo de tabuleiro estilo CLUE com multiplayer online por código de sala","engines":{"node":">=18"},"main":"server.js","name":"detetive-da-mansao-multiplayer","scripts":{"start":"node server.js","test":"node test/simulate.js"},"version":"1.0.0"}
